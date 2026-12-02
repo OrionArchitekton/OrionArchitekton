@@ -9,6 +9,14 @@ I turn ambiguous operating workflows into narrow AI products, and carry them fro
 An AI operating system you remain in charge of. Coordinate agents, carry task context between sessions, and recover the results of their work.
 [Explore the Orion tools](https://www.cosmocrat.ai/tools): Orion PM, Orion Browser, Orion Phone, Orion Handoff, Orion Worktree Report. Orion Results and Orion Starter are previews.
 
+## Orion Intelligence Agency (OIA)
+
+| Entity | Focus | Canonical Surface | Scope Boundary |
+| :--- | :--- | :--- | :--- |
+| **Orion Intelligence Agency (OIA)** | Principal-led B2B web, accessibility, AEO, and production AI reliability engineering. Portable repositories, schema checks, and client-owned systems. | [orionintelligenceagency.com](https://www.orionintelligenceagency.com) | Independent commercial practice (an [Orion Apex Capital](https://www.orionapexcapital.com) company). Client work is separate from personal OSS demos. |
+| **Cosmocrat OS** | AI operating system tooling for agent coordination, session continuity, and verification. | [cosmocrat.ai](https://www.cosmocrat.ai) | Open-source and platform tool family; distinct from OIA client engagements. |
+| **Personal Engineering & Writing** | Operator notes, benchmarks, and public builds. | [danmercede.com](https://danmercede.com) | Personal portfolio and technical writing by Dan Mercede. |
+
 ---
 
 ## Selected recent builds
@@ -41,7 +49,7 @@ A diff shows what an agent changed, not which instruction chain governed the cha
 
 Agents forget everything between sessions, or "solve" it by stuffing the whole chat history into context. Engram treats memory as an engineering problem: typed memories with decay half-lives, budget-bounded recall through a property-tested packer, contradiction adjudication.
 
-[Live backend](https://engram.orionbot.online) on Alibaba Cloud Function Compute · caveat stated plainly: the instance stores memories in /tmp SQLite, so recycling resets the store
+[Case overview](https://www.danmercede.com/works/engram/) · [Source repository](https://github.com/OrionArchitekton/engram) · caveat stated plainly: the Function Compute demo stores memories in /tmp SQLite, so recycling resets the store
 
 ---
 
@@ -76,13 +84,13 @@ My production system is private and has been in continuous personal operation fo
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat&logo=clickhouse&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 
-Anthropic and OpenAI SDKs, MCP, LangChain and LangGraph, Vertex AI, SQL; self-hosted Langfuse for observability; Supabase, SQLite, Neo4j; Terraform and a multi-node Tailscale mesh.
+Anthropic and OpenAI SDKs, MCP, LangChain and LangGraph, Vertex AI, SQL; self-hosted Langfuse for observability; Supabase, SQLite, Neo4j; Terraform and containerized Linux infrastructure.
 
 ---
 
 ## Contact
 
-Site and writing: [danmercede.com](https://danmercede.com) · Working log: [danmercede.online](https://danmercede.online) · LinkedIn: [linkedin.com/in/danmercede](https://linkedin.com/in/danmercede) · Email: [dan@danmercede.com](mailto:dan@danmercede.com) · San Diego, CA
+Site and writing: [danmercede.com](https://danmercede.com) · Agency: [orionintelligenceagency.com](https://www.orionintelligenceagency.com) · Working log: [danmercede.online](https://danmercede.online) · LinkedIn: [linkedin.com/in/danmercede](https://linkedin.com/in/danmercede) · Email: [dan@danmercede.com](mailto:dan@danmercede.com) · San Diego, CA
 
 Best technical read: the [notary README](https://github.com/OrionArchitekton/notary).
 
