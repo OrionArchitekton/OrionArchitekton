@@ -13,8 +13,8 @@ An AI operating system you remain in charge of. Coordinate agents, carry task co
 
 | Entity | Focus | Canonical Surface | Scope Boundary |
 | :--- | :--- | :--- | :--- |
-| **Orion Intelligence Agency (OIA)** | Principal-led B2B web, accessibility, AEO, and production AI reliability engineering. Portable repositories, schema checks, and client-owned systems. | [orionintelligenceagency.com](https://www.orionintelligenceagency.com) | Independent commercial practice (an [Orion Apex Capital](https://www.orionapexcapital.com) company). Client work is separate from personal OSS demos. |
-| **Cosmocrat OS** | AI operating system tooling for agent coordination, session continuity, and verification. | [cosmocrat.ai](https://www.cosmocrat.ai) | Open-source and platform tool family; distinct from OIA client engagements. |
+| **Orion Intelligence Agency (OIA)** | Principal-led B2B web, accessibility, AEO, and production AI reliability engineering. Portable repositories, schema checks, and client-owned systems. | [orionintelligenceagency.com](https://www.orionintelligenceagency.com) | Independent commercial practice (an [Orion Apex Capital](https://www.orionapexcapital.com) company). Its services are separate from my personal open-source demos. |
+| **Cosmocrat OS** | AI operating system tooling for agent coordination, session continuity, and verification. | [cosmocrat.ai](https://www.cosmocrat.ai) | Open-source and platform tool family; separate from OIA's services. |
 | **Personal Engineering & Writing** | Operator notes, benchmarks, and public builds. | [danmercede.com](https://danmercede.com) | Personal portfolio and technical writing by Dan Mercede. |
 
 ---
